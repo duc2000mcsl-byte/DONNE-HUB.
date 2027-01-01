@@ -108,11 +108,16 @@ local function clear()
 end
 
 local oldQuality = Enum.QualityLevel.Automatic
+local oldShadows = Lighting.GlobalShadows
+local low = false
+
 pcall(function()
     oldQuality = settings().Rendering.QualityLevel
-end local low = false
+end)
 
 local function show(tab)
+
+local function show(tab) 
     clear()
     label(tab,0)
 
