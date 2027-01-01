@@ -116,8 +116,7 @@ pcall(function()
 end)
 
 local function show(tab)
-
-local function show(tab) 
+ 
     clear()
     label(tab,0)
 
