@@ -110,7 +110,7 @@ end
 local oldQuality = Enum.QualityLevel.Automatic
 pcall(function()
     oldQuality = settings().Rendering.QualityLevel
-endlocal low = false
+end local low = false
 
 local function show(tab)
     clear()
