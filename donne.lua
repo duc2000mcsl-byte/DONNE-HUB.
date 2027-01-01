@@ -18,6 +18,9 @@ end
 local gui = Instance.new("ScreenGui")
 gui.Name = "DONNE_V4"
 gui.ResetOnSpawn = false
+gui.Enabled = true
+gui.DisplayOrder = 999999
+gui.IgnoreGuiInset = true
 gui.Parent = pg
 
 local main = Instance.new("Frame")
@@ -104,9 +107,10 @@ local function clear()
     end
 end
 
-local oldQuality = settings().Rendering.QualityLevel
-local oldShadows = Lighting.GlobalShadows
-local low = false
+local oldQuality = Enum.QualityLevel.Automatic
+pcall(function()
+    oldQuality = settings().Rendering.QualityLevel
+endlocal low = false
 
 local function show(tab)
     clear()
